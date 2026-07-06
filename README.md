@@ -189,7 +189,7 @@ Always consult a qualified and licensed attorney for specific legal matters.
 
 ## 👨‍💻 Built By
 
-**Vivek Dubey** — AI Enginner   
+**Vivek Dubey** — AI Enginneer
 Building toward a startup-level legal AI product for India 🇮🇳
 
 ---
